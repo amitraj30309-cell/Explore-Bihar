@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Webpage</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="background-elements">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+</div>
+    <main class="container">
+
+    <header>
+        <h1>Explore <span>Bihar</span></h1>
+        <p>A Responsive Web Design Project by Amit Kumar</p>
+    </header>
+
+    <section class="planner-card glassmorphism">
+
+        <form>
+
+            <div class="form-group">
+                <label for="starting-city">Starting City</label>
+                <input type="text"
+                       id="starting-city"
+                       placeholder="e.g. Patna"
+                       value="Patna"
+                       required>
+            </div>
+
+            <div class="form-group">
+                <label for="budget">Total Budget (INR)</label>
+                <input type="text"
+                       id="budget"
+                       placeholder="e.g. 5000 INR"
+                       required>
+            </div>
+
+            <div class="form-group">
+                <label for="travel-mode">Travel Mode</label>
+
+                <select id="travel-mode" required>
+                    <option value="Train">Train</option>
+                    <option value="Bus">Bus</option>
+                    <option value="Car">Car</option>
+                    <option value="Bike">Bike</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="duration">Duration</label>
+                <input type="text"
+                       id="duration"
+                       placeholder="e.g. 3 Days"
+                       required>
+            </div>
+
+            <div class="form-group">
+                <label for="interests">Interests</label>
+                <input type="text"
+                       id="interests"
+                       placeholder="e.g. History, Culture, Nature"
+                       required>
+            </div>
+
+            <div class="form-group full-width">
+                <label for="extra-questions">
+                    Additional Requirements (Optional)
+                </label>
+
+                <textarea id="extra-questions"
+                          rows="3"
+                          placeholder="Any specific places or food you must try?">
+                </textarea>
+            </div>
+
+            <button type="submit" class="glow-button">
+                Generate Itinerary
+            </button>
+
+        </form>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Bihar Explore. All rights reserved.</p>
+    </footer>
+
+</main>
+</body>
+</html>
